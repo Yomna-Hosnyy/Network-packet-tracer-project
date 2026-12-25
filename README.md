@@ -6,39 +6,39 @@ A computer networking project designed and implemented using **Cisco Packet Trac
 
 This project focuses on designing and configuring a multi-router network topology that connects multiple Local Area Networks (LANs) through an Internet Service Provider (ISP).
 
-It demonstrates fundamental networking concepts, including IP addressing, subnetting, routing, and network configuration.
+It demonstrates practical networking concepts, including IP addressing, subnetting, routing, DHCP, and server configuration.
 
 ## 🛠️ Technologies & Concepts
 
 - **Cisco Packet Tracer** – Network simulation and design.
-- **IPv4 Addressing** – Assigning IP addresses to network devices.
-- **VLSM Subnetting** – Using different subnet masks based on network requirements.
+- **IPv4 Addressing & VLSM** – Efficient IP address allocation and subnetting.
 - **DHCP Configuration** – Automatically assigning IP addresses to PCs.
 - **Static Routing** – Enabling communication between different networks.
 - **Router & Switch Configuration** – Configuring network devices and interfaces.
-- **Server Configuration** – Assigning a static IP address and configuring network settings.
+- **Server Configuration** – Configuring multiple network services.
 
-## 🌐 Network Topology
+## 🌐 Network Services
 
-The network consists of:
+The server provides the following services:
 
-- Multiple routers connected in a serial WAN topology.
-- An ISP connected to the internal network.
-- Multiple LANs, each containing a switch and end devices.
-- A server connected to one of the LANs.
+- **DNS:** Resolves domain names into IP addresses.
+- **FTP:** Supports file transfer between network devices.
+- **HTTP:** Hosts a website with a customized `index.html` file that I edited.
+- **SMTP & Email:** Configured email communication between PCs.
+
+## 📧 Email Communication
+
+Configured email services to demonstrate sending and receiving emails between **PC0 and PC4**, allowing communication across different LANs.
 
 ## 🎯 Project Objectives
 
-- Design a functional multi-LAN network.
-- Apply subnetting and IP address allocation.
-- Configure DHCP on routers.
-- Implement static routing between networks.
-- Understand communication between LANs and WAN connections.
-- Practice network configuration and troubleshooting.
+- Design a multi-router network connecting multiple LANs through an ISP.
+- Apply VLSM subnetting and IPv4 addressing.
+- Configure DHCP and static routing.
+- Set up DNS, FTP, HTTP, and Email services.
+- Customize the hosted website by editing its `index.html` file.
+- Test network connectivity and communication between devices.
 
-## 🎓 Academic Background
-
-This project was developed during my **third year as a Computer Science student at the Faculty of Computers and Information Sciences (FCIS)** as part of my practical learning in Computer Networks.
 
 ## 📁 Project Files
 
@@ -48,4 +48,4 @@ This project was developed during my **third year as a Computer Science student 
 ## 👩‍💻 Author
 
 **Yomna Hosny**  
-Computer Science Undergraduate | FCIS
+Computer Science | FCIS
